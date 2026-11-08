@@ -3,7 +3,7 @@
 A small, bare-metal flight controller for an X quadcopter on an STM32F411
 "BlackPill". It's written directly against the registers (no HAL, no RTOS),
 with just enough code to fly in self-levelling (angle) mode.
-(drone.jpeg)
+![Bsc degree project](drone.jpeg)
 ## How it works
 
 The control loop runs at 500 Hz:
