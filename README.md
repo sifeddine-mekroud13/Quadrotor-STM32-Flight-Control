@@ -1,9 +1,13 @@
 # Quadrotor-STM32-Flight-Control
 
+[![build](https://github.com/sifeddine-mekroud13/Quadrotor-STM32-Flight-Control/actions/workflows/build.yml/badge.svg)](https://github.com/sifeddine-mekroud13/Quadrotor-STM32-Flight-Control/actions/workflows/build.yml)
+
 A small, bare-metal flight controller for an X quadcopter on an STM32F411
 "BlackPill". It's written directly against the registers (no HAL, no RTOS),
 with just enough code to fly in self-levelling (angle) mode.
+
 ![Bsc degree project](drone.jpeg)
+
 ## How it works
 
 The control loop runs at 500 Hz:
@@ -155,3 +159,8 @@ lib/cmsis/     CMSIS core and STM32F4 device headers
 This is meant to stay simple, so there is no battery monitoring, no
 configurator or telemetry, no DShot, and no rate (acro) mode. Yaw drifts
 slowly because it only holds a rate, not a heading.
+
+## License
+
+MIT, see [LICENSE](LICENSE). The CMSIS headers in `lib/cmsis` are from Arm and
+ST under the Apache 2.0 license, their license files are next to them.
